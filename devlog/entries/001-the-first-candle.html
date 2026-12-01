@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The First Candle · Dungeons of Sorrow</title>
+<meta name="description" content="Entry I of the Dungeons of Sorrow devlog: a dead saint, a dungeon that builds itself, and a man who gets stronger the more it hurts.">
+<meta property="og:title" content="The First Candle · Dungeons of Sorrow">
+<meta property="og:image" content="../img/001/arena.webp">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%230b0a0c'/><rect x='7' y='7' width='2' height='7' fill='%23e9dfc7'/><rect x='7' y='3' width='2' height='3' fill='%23ff7a2a'/><rect x='7' y='2' width='2' height='1' fill='%23e8c46a'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="studio"><a href="../index.html">Dungeons of Sorrow · the chronicle</a></div>
+</header>
+
+<article class="entry">
+  <header>
+    <div class="entry-number">Entry I</div>
+    <h1>The First Candle</h1>
+    <div class="byline">The first of December, 2026 · Tom, Sage &amp; Noor</div>
+  </header>
+
+  <div class="prose">
+    <p class="lead">Every story about a dungeon begins with someone deciding to go down the stairs. Ours begins a little earlier, with a funeral nobody attended.</p>
+
+    <div class="lore">
+      <p>There was once a saint who wept for the world. Every grief that was too heavy for a mortal heart, the Weeping Saint took in and carried, so that widows could sleep and soldiers could come home.</p>
+      <p>Three hundred years ago, someone killed it. And every tear it had ever held fell back into the world at once, and gathered, and learned to walk.</p>
+      <p>We call them the Sorrows.</p>
+    </div>
+
+    <p>That's the world of <em>Dungeons of Sorrow</em>: a dark fantasy game you play through your own eyes, sword (or flail, or bell) in hand, descending through places drowned in grief. It's our love letter to the fantasy shooters of the late nineties, the ones with torchlit castles, cryptic levers and that particular kind of gloom you only got from a CRT at two in the morning. Same mood, a different story.</p>
+  </div>
+
+  <figure>
+    <img src="../img/001/arena.webp" alt="A hall of stone pillars over a chasm. Two hooded figures stand near the torches." loading="lazy">
+    <figcaption>A hall above a chasm. The two shapes by the torches are not statues.</figcaption>
+  </figure>
+
+  <div class="prose">
+    <h2>A dungeon that dreams itself</h2>
+    <p>Nobody drew the place in that picture. It drew itself.</p>
+    <p>Tom built a machine that imagines dungeons: gatehouses that lead down into keeps, keeps into prisons, prisons into catacombs, and catacombs into the deep. It knows that a crypt wants sarcophagi, that a chasm wants a narrow bridge, that a good dungeon has a secret room and a long way round. Every time you descend, it dreams a new one.</p>
+    <p>This week, for the first time, that dreaming happened <em>inside the game</em>. Press a key and the halls rearrange themselves while you wait. Some are flooded to the knee. Some have grates in the ceiling, and through them a bruised purple sky and a few shafts of cold moonlight. Every torch on every wall is a real flame that flickers, and casts real shadows when you walk past it.</p>
+  </div>
+
+  <figure class="narrow">
+    <img src="../img/001/torch.webp" alt="A single torch on a brick wall, its light falling in soft rings, a purple sky above" loading="lazy">
+    <figcaption>Look at the light around the torch: it falls off in rings, not a smooth glow. That's on purpose.</figcaption>
+  </figure>
+
+  <div class="prose">
+    <h2>How you remember it</h2>
+    <p>Here's a confession: the old games never really looked like you remember them. Your memory filled in the gaps. The torchlight was warmer, the fog thicker, the shadows deeper than any 1996 computer could manage.</p>
+    <p>So that's what we're building. Not how those games looked, but how they <em>felt</em>. Chunky pixels, a hand-picked set of 256 colours (rust, bone, ash, candle-gold, drowned teal, bruise), and light that steps down in rings the way it used to. Then everything those old machines couldn't do on top: fog you can see torchlight hanging in, moonlight falling through grates, embers that light up the walls as they fly.</p>
+    <p>You can choose how far back you want to go. There are three looks in the game, and you can flip between them any time. Try it here:</p>
+  </div>
+
+  <div class="looks" data-look="remembered">
+    <div class="frame">
+      <img class="y1996" src="../img/001/look-1996.webp" alt="The same corridor in the 1996 look: coarse pixels, heavy dithering, banded light" loading="lazy">
+      <img class="remembered" src="../img/001/look-remembered.webp" alt="The same corridor in the Remembered look" loading="lazy">
+      <img class="modern" src="../img/001/look-modern.webp" alt="The same corridor in the Modern look: smooth colours, crisp detail" loading="lazy">
+    </div>
+    <div class="switch" role="group" aria-label="Choose a look">
+      <button type="button" data-set="y1996" aria-pressed="false">1996</button>
+      <button type="button" data-set="remembered" aria-pressed="true">Remembered</button>
+      <button type="button" data-set="modern" aria-pressed="false">Modern</button>
+    </div>
+  </div>
+
+  <div class="prose">
+    <p><b>1996</b> is pure nostalgia: big pixels, speckled colours, enemies that move in jerky little frames like the nightmares you had after playing too late. <b>Remembered</b> is the game as it lives in your memory, and it's how we think it looks best. <b>Modern</b> keeps the shapes and the mood and smooths everything else away.</p>
+
+    <h2>The Flagellant</h2>
+    <p>The first of four heroes is a penitent who walked into the dark on purpose. The Flagellant is a big, slow, stubborn soul with a strange gift: <em>pain makes him stronger</em>. Every wound fills a well of <b>Penance</b>, and Penance is what he spends on his most terrible blows.</p>
+    <p>So the game asks you an odd question: how much are you willing to get hurt?</p>
+
+    <div class="cast">
+      <div><b>The Scourge</b>A barbed whip. Quick and cruel. With enough Penance, he spins and lashes everything around him.</div>
+      <div><b>The Censer-Flail</b>A burning incense-burner on a chain. It really swings, and its embers light the walls. It can leave a cloud of holy, burning smoke behind.</div>
+      <div><b>The Grief Bell</b>A great bronze bell. Ring it, and every bit of Penance you've gathered pours out at once. Everything nearby falls still.</div>
+    </div>
+
+    <p>These first weapons are rough stand-ins, put together out of simple shapes so we could feel how they swing. The real Censer-Flail is next on Tom's workbench. It's a strange feeling, swinging a placeholder and knowing its replacement is waiting to be carved.</p>
+  </div>
+
+  <figure>
+    <img src="../img/001/sorrow.webp" alt="A hooded, robed figure in a mossy brick room, a torch behind it" loading="lazy">
+    <figcaption>A Sorrow. If you get close enough, you can see it crying.</figcaption>
+  </figure>
+
+  <div class="prose">
+    <h2>The Sorrows</h2>
+    <p>And then there are the things you'll meet down there. The first Sorrow is a hooded shape with pale, drowned-teal eyes. It doesn't walk; it drifts. It waits by the torches. If it sees you, it comes, and it doesn't make a sound. Tears drip from under the hood the whole time.</p>
+    <p>We wanted the first enemy to be sad before it was scary. It should feel a little like you're putting something to rest rather than killing it. <em class="whisper">Every Sorrow was somebody's grief, once.</em></p>
+  </div>
+
+  <figure>
+    <img src="../img/001/gathering.webp" alt="Three hooded figures gathered in a torchlit stone room" loading="lazy">
+    <figcaption>They gather. We're not sure yet what they're mourning.</figcaption>
+  </figure>
+
+  <div class="prose">
+    <h2>What comes next</h2>
+    <p>Right now it's one hero, one kind of Sorrow, and an endless supply of dungeons. Next we want doors that stay shut until you find the right key, and levers in one place that change things somewhere else. Then the first real region of the world: <b>the Drowned Cantons</b>, where the bells still ring under the water, and draining one reservoir changes three other places at once.</p>
+    <p>Noor, we suspect, will have suggestions. Several. All of them wonderful, and all of them harder to build. We're counting on it.</p>
+
+    <p class="signoff">See you in the dark.<br>Tom, Sage &amp; Noor</p>
+
+    <a class="back" href="../index.html">← Back to the chronicle</a>
+  </div>
+</article>
+
+<footer>
+  Bad Ideas Works · where bad ideas receive suspiciously serious engineering
+</footer>
+
+<script>
+  // The three-looks switcher: one frame, three pictures, a button for each.
+  document.querySelectorAll(".looks").forEach(function (box) {
+    box.querySelectorAll("button").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        box.dataset.look = btn.dataset.set;
+        box.querySelectorAll("button").forEach(function (b) {
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+      });
+    });
+  });
+</script>
+</body>
+</html>

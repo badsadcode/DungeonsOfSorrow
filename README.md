@@ -7,6 +7,8 @@ It's a spiritual successor to the 90s fantasy shooters, with its own story, buil
 > The Weeping Saint carried the world's sorrow so mortals wouldn't have to. Then it was murdered,
 > and every tear it held came back as something with claws.
 
+**Devlog:** https://badsadcode.github.io/DungeonsOfSorrow/ (sources in `devlog/`, see `devlog/WRITING.md`)
+
 ## Running it
 
 1. Install the .NET 8 SDK and Godot 4.7.2 **.NET/mono** edition.
@@ -23,7 +25,7 @@ It's a spiritual successor to the 90s fantasy shooters, with its own story, buil
 | F12 | save the Sorrow palette to `user://sorrow_palette.png` |
 | Esc | release the mouse (click to grab it again) |
 
-Command line, after `--`: `--seed 7 --preset dungeon --style castle --profile 0..2 --smoke-test`.
+Command line, after `--`: `--seed 7 --preset dungeon --style castle --profile 0..2 --smoke-test --shots [--clean]`.
 
 ## What's in Milestone 0
 

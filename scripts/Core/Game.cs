@@ -51,6 +51,7 @@ public partial class Game : Node
     public int Kills { get; private set; }
     public bool Generating { get; private set; }
     public VisualProfile Profile => _profiles[_profileIndex];
+    public Hud HudNode => _hud;
 
     Node3D _worldRoot;
     Atmosphere _atmosphere;

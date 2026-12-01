@@ -9,7 +9,7 @@ namespace DungeonsOfSorrow.Core;
 /// Run with:  godot -- --shots
 /// Stands still at the start and in the biggest rooms (enemies frozen) and saves screenshots
 /// to user://shots/: the start in every look, the rooms in the default one. Then quits.
-/// Handy for comparing looks, or for a devlog.
+/// Add --clean to hide the HUD (devlog pictures). Handy for comparing looks, or for a devlog.
 /// </summary>
 public partial class ScreenshotTour : Node
 {
@@ -68,6 +68,7 @@ public partial class ScreenshotTour : Node
             _stops.Add((spot, yaw, $"room{room.Id}_{room.Kind}"));
         }
         foreach (var n in GetTree().GetNodesInGroup(Combat.MeleeQuery.EnemyGroup)) n.ProcessMode = ProcessModeEnum.Disabled;
+        if (System.Array.IndexOf(OS.GetCmdlineUserArgs(), "--clean") >= 0) Game.HudNode.Visible = false;
         _stop = 0;
         MoveTo(_stops[0]);
         _wait = 3.0;   // let SDFGI and the fog settle
