@@ -1,0 +1,17 @@
+<Project Sdk="Godot.NET.Sdk/4.7.2">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <RootNamespace>DungeonsOfSorrow</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <!-- NoorLevel (the C# BadLevel) is vendored under libs/ and built as its own project.
+       Keep its sources out of the game assembly so nothing compiles twice. -->
+  <ItemGroup>
+    <Compile Remove="libs/**" />
+    <None Remove="libs/**" />
+    <ProjectReference Include="libs/NoorLevel/NoorLevel.csproj" />
+  </ItemGroup>
+</Project>

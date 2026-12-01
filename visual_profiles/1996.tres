@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="VisualProfile" format=3]
+
+[ext_resource type="Script" path="res://scripts/Rendering/VisualProfile.cs" id="1_vp"]
+
+[resource]
+script = ExtResource("1_vp")
+ProfileName = "1996"
+TargetHeight = 360
+PaletteEnabled = true
+DitherStrength = 1.0
+LightSteps = 6
+AnimationFps = 10
+VolumetricFog = true
+FogDensity = 0.03
+Glow = true
+Ssao = false
+Ssil = false
+Sdfgi = false
+MaxShadowedLights = 4
