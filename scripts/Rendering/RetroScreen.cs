@@ -25,7 +25,7 @@ public partial class RetroScreen : SubViewportContainer
     public override void _Ready()
     {
         Name = "RetroScreen";
-        SetAnchorsPreset(LayoutPreset.FullRect);
+        SetAnchorsAndOffsetsPreset(LayoutPreset.FullRect);
         Stretch = true;
         TextureFilter = TextureFilterEnum.Nearest;
         // We read input through the Input singleton, the container needn't forward any.
@@ -63,6 +63,6 @@ public partial class RetroScreen : SubViewportContainer
         int windowHeight = (int)GetTree().Root.Size.Y;
         StretchShrink = _profile.TargetHeight <= 0
             ? 1
-            : Mathf.Max(1, Mathf.RoundToInt(windowHeight / (float)_profile.TargetHeight));
+            : Mathf.Max(1, Mathf.CeilToInt(windowHeight / (float)_profile.TargetHeight - 0.01f));
     }
 }

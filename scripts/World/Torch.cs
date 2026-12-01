@@ -31,7 +31,7 @@ public partial class Torch : Node3D
         Light.LightEnergy = IsTorch ? 2.2f : 1.6f;
         Light.OmniRange = IsTorch ? 9f : 11f;
         Light.OmniAttenuation = 1.2f;
-        Light.LightVolumetricFogEnergy = 1.5f;
+        Light.LightVolumetricFogEnergy = 0.7f;
         Light.ShadowEnabled = false;
         Light.Position = new Vector3(0, 0.15f, 0);
         AddChild(Light);

@@ -157,6 +157,9 @@ public partial class CenserFlail : MeleeWeapon
         float dt = Mathf.Min((float)delta, 1f / 30f);
         var anchor = _anchor.GlobalPosition;
 
+        // Teleported, respawned or just equipped? Re-hang the chain instead of letting it
+        // stretch across the room.
+        if (_p != null && _p[1].DistanceTo(anchor) > 1f) _settled = false;
         if (!_settled || _p == null)
         {
             _p = new Vector3[Links + 1];
@@ -255,7 +258,7 @@ public partial class PenitentsMaul : MeleeWeapon
             ((IDamageable)e).TakeDamage(new DamageInfo { Amount = 10f + 45f * falloff, Direction = away + Vector3.Up * 0.6f, Knockback = 9f, Source = Player });
         }
         Effects.Ring(EffectsParent, spot, radius, Shade(Ramp.Ember, 12));
-        Effects.Burst(EffectsParent, spot, Shade(Ramp.Ash, 9), 40, 5f, 0.08f, 0.8f);
+        Effects.Burst(EffectsParent, spot, Shade(Ramp.Ash, 9), 30, 3f, 0.05f, 0.7f, spread: 50f);
         Player.Weapons.Kick(0.12f);
     }
 }

@@ -19,7 +19,7 @@ public partial class Hud : CanvasLayer
     {
         Name = "Hud";
         _damageFlash = new ColorRect { Color = Shade(Ramp.Blood, 8) with { A = 0 }, MouseFilter = Control.MouseFilterEnum.Ignore };
-        _damageFlash.SetAnchorsPreset(Control.LayoutPreset.FullRect);
+        _damageFlash.SetAnchorsAndOffsetsPreset(Control.LayoutPreset.FullRect);
         AddChild(_damageFlash);
 
         _info = MakeLabel(Control.LayoutPreset.TopLeft, 18, Shade(Ramp.Bone, 12), new Vector2(16, 12));

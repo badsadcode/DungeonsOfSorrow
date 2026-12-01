@@ -26,7 +26,7 @@ namespace DungeonsOfSorrow.Core;
 ///   │                                                              └─ Sorrow0..N, effects
 ///   ├─ Hud (full resolution)
 ///   └─ ShadowBudget
-/// Command line (after --): --seed N  --preset dungeon  --style castle  --profile 0..2  --smoke-test
+/// Command line (after --): --seed N  --preset dungeon  --style castle  --profile 0..2  --smoke-test  --shots
 /// </summary>
 public partial class Game : Node
 {
@@ -62,7 +62,7 @@ public partial class Game : Node
     public override void _Ready()
     {
         InputSetup.EnsureDefaults();
-        ParseCommandLine(out bool smokeTest);
+        ParseCommandLine(out bool smokeTest, out bool shots);
 
         _profiles = LoadProfiles();
         Screen = new RetroScreen();
@@ -78,12 +78,13 @@ public partial class Game : Node
 
         ApplyProfile(Mathf.Clamp(StartProfile, 0, _profiles.Length - 1));
         if (smokeTest) AddChild(new SmokeTest { Game = this });
+        if (shots) AddChild(new ScreenshotTour { Game = this });
         GenerateLevel(Seed);
     }
 
-    void ParseCommandLine(out bool smokeTest)
+    void ParseCommandLine(out bool smokeTest, out bool shots)
     {
-        smokeTest = false;
+        smokeTest = shots = false;
         var args = OS.GetCmdlineUserArgs();
         for (int i = 0; i < args.Length; i++)
         {
@@ -95,6 +96,7 @@ public partial class Game : Node
                 case "--style": ArchStyle = next; i++; break;
                 case "--profile": StartProfile = int.Parse(next); i++; break;
                 case "--smoke-test": smokeTest = true; break;
+                case "--shots": shots = true; break;
             }
         }
     }

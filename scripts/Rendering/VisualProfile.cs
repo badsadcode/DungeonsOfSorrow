@@ -15,7 +15,7 @@ public partial class VisualProfile : Resource
     [Export] public string ProfileName = "Remembered";
 
     [ExportGroup("Retro")]
-    /// <summary>Height of the 3D image in pixels (360 = chunky, 540 = medium). 0 = native resolution.</summary>
+    /// <summary>Most lines the 3D image may have (360 = chunky, 540 = medium); pixels stay whole multiples. 0 = native resolution.</summary>
     [Export(PropertyHint.Range, "0,1080,1")] public int TargetHeight = 540;
     [Export] public bool PaletteEnabled = true;
     [Export(PropertyHint.Range, "0,1,0.05")] public float DitherStrength = 0.35f;
@@ -26,7 +26,7 @@ public partial class VisualProfile : Resource
 
     [ExportGroup("Modern")]
     [Export] public bool VolumetricFog = true;
-    [Export(PropertyHint.Range, "0,0.2,0.001")] public float FogDensity = 0.03f;
+    [Export(PropertyHint.Range, "0,0.2,0.001")] public float FogDensity = 0.025f;
     [Export] public bool Glow = true;
     [Export] public bool Ssao = true;
     [Export] public bool Ssil = false;

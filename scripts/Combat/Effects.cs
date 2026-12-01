@@ -7,7 +7,8 @@ namespace DungeonsOfSorrow.Combat;
 public static class Effects
 {
     public static void Burst(Node3D parent, Vector3 position, Color color, int amount = 24,
-                             float speed = 4f, float size = 0.06f, float lifetime = 0.6f, float gravity = -12f)
+                             float speed = 4f, float size = 0.06f, float lifetime = 0.6f, float gravity = -12f,
+                             float spread = 180f)
     {
         if (parent == null || !parent.IsInsideTree()) return;
         var p = new CpuParticles3D
@@ -20,7 +21,7 @@ public static class Effects
             Mesh = new QuadMesh { Size = new Vector2(size, size) },
             MaterialOverride = RetroMaterials.Particle(),
             Direction = Vector3.Up,
-            Spread = 180f,
+            Spread = spread,
             InitialVelocityMin = speed * 0.4f,
             InitialVelocityMax = speed,
             Gravity = new Vector3(0, gravity, 0),
